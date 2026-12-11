@@ -1,10 +1,22 @@
-# Autonomous AI Agent Generator
+<div align="center">
 
-A durable control plane for autonomous multi-model engineering agents using OpenAI, Anthropic, and GitHub.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/auto-ai-gen-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/auto-ai-gen-light.svg">
+  <img alt="Auto AI Gen" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/auto-ai-gen-dark.svg" width="100%">
+</picture>
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-0284C7?style=flat-square&labelColor=0F172A)
-![Providers](https://img.shields.io/badge/Providers-OpenAI%20%7C%20Anthropic-0284C7?style=flat-square&labelColor=0F172A)
-![CI](https://img.shields.io/badge/Checks-pytest%20%2B%20ruff-0284C7?style=flat-square&labelColor=0F172A)
+<h1>Auto AI Gen</h1>
+
+<p><b>Durable control plane for autonomous multi-model AI engineering agents across OpenAI, Anthropic, and GitHub</b></p>
+
+<p><code>Python · OpenAI · Anthropic · GitHub</code></p>
+
+<p><a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+
+</div>
+
+<br/>
 
 ## Overview
 
@@ -44,3 +56,27 @@ ruff check .
 - [CI repair and interruption](docs/ci-repair-and-interruption.md)
 - [Subscription limit recovery](docs/subscription-limit-recovery.md) and [local subscription runner](docs/local-subscription-runner.md)
 - [Security boundaries](docs/security-boundaries.md)
+
+<br/>
+
+## Connected Projects
+
+| Project | Relationship | Links |
+|---|---|---|
+| **HiveMind (Phone App)** | Phone-first AI prompt router via Apple Shortcuts | [Live](https://ndabney562.github.io/hivemind-app/) · [Repository](https://github.com/ndabney562/hivemind-app) |
+| **HiveKit** | Shared Swift logic & CLI tooling for Hive | [Repository](https://github.com/ndabney562/hive-kit) |
+| **World Simulator** | Continuous-scale Earth simulation | [Live](https://ndabney562.github.io/world-simulator/) · [Repository](https://github.com/ndabney562/world-simulator) |
+
+<br/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-light.svg">
+  <img alt="" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-dark.svg" width="100%">
+</picture>
+
+<sub>Part of <a href="https://github.com/ndabney562">Noah Dabney (@ndabney562)</a> · Editorial Engineering Studio</sub>
+
+</div>
