@@ -14,8 +14,6 @@
 
 <br/>
 
-<br/>
-
 ## Overview
 
 `auto-ai-gen` orchestrates multi-step code generation, independent cross-model review, transactional multi-file patching, bounded automatic repair, and GitHub PR publishing through a durable task queue and state machine.
@@ -59,16 +57,9 @@ ruff check .
 
 ## Connected Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top"><b>HiveMind (Phone App)</b><br/><sub>Phone-first AI prompt router via Apple Shortcuts</sub><br/><a href="https://ndabney562.github.io/hivemind-app/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-app">Repository</a></td>
-    <td width="50%" valign="top"><b>HiveKit</b><br/><sub>Shared Swift logic & CLI tooling for Hive</sub><br/><a href="https://github.com/ndabney562/hive-kit">Repository</a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><b>World Simulator</b><br/><sub>Continuous-scale Earth simulation</sub><br/><a href="https://ndabney562.github.io/world-simulator/"><b>Live</b></a> · <a href="https://github.com/ndabney562/world-simulator">Repository</a></td>
-    <td width="50%"></td>
-  </tr>
-</table>
+- **HiveMind (Phone App)** — Phone-first AI prompt router via Apple Shortcuts · [**Live**](https://ndabney562.github.io/hivemind-app/) · [Repository](https://github.com/ndabney562/hivemind-app)
+- **HiveKit** — Shared Swift logic & CLI tooling for Hive · [Repository](https://github.com/ndabney562/hive-kit)
+- **World Simulator** — Continuous-scale Earth simulation · [**Live**](https://ndabney562.github.io/world-simulator/) · [Repository](https://github.com/ndabney562/world-simulator)
 
 <br/>
 
