@@ -6,15 +6,13 @@
   <img alt="Auto AI Gen" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/auto-ai-gen-dark.svg" width="100%">
 </picture>
 
-<h1>Auto AI Gen</h1>
+<br/>
 
-<p><b>Durable control plane for autonomous multi-model AI engineering agents across OpenAI, Anthropic, and GitHub</b></p>
-
-<p><code>Python · OpenAI · Anthropic · GitHub</code></p>
-
-<p><a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+<p><code>Python · OpenAI · Anthropic · GitHub</code> · <a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
 
 </div>
+
+<br/>
 
 <br/>
 
@@ -61,11 +59,16 @@ ruff check .
 
 ## Connected Projects
 
-| Project | Relationship | Links |
-|---|---|---|
-| **HiveMind (Phone App)** | Phone-first AI prompt router via Apple Shortcuts | [Live](https://ndabney562.github.io/hivemind-app/) · [Repository](https://github.com/ndabney562/hivemind-app) |
-| **HiveKit** | Shared Swift logic & CLI tooling for Hive | [Repository](https://github.com/ndabney562/hive-kit) |
-| **World Simulator** | Continuous-scale Earth simulation | [Live](https://ndabney562.github.io/world-simulator/) · [Repository](https://github.com/ndabney562/world-simulator) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><b>HiveMind (Phone App)</b><br/><sub>Phone-first AI prompt router via Apple Shortcuts</sub><br/><a href="https://ndabney562.github.io/hivemind-app/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-app">Repository</a></td>
+    <td width="50%" valign="top"><b>HiveKit</b><br/><sub>Shared Swift logic & CLI tooling for Hive</sub><br/><a href="https://github.com/ndabney562/hive-kit">Repository</a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>World Simulator</b><br/><sub>Continuous-scale Earth simulation</sub><br/><a href="https://ndabney562.github.io/world-simulator/"><b>Live</b></a> · <a href="https://github.com/ndabney562/world-simulator">Repository</a></td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
 <br/>
 
