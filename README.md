@@ -8,12 +8,30 @@
 
 <br/>
 
-<p><code>Python · OpenAI · Anthropic · GitHub</code> · <a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+<p><a href="#what-this-is">What This Is</a> · <a href="#how-it-works">How It Works</a> · <a href="#for-developers">For Developers</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
 
 </div>
 
-> [!TIP]
-> **TL;DR:** A durable Python control plane that schedules multi-file AI coding tasks, applies atomic git patches, runs cross-model reviews, and publishes verified PRs automatically.
+## What This Is
+
+**Auto AI Gen** is an automated AI coding assistant that plans, writes, double-checks, and ships software updates safely.
+
+- **Checks its own work:** A second AI model reviews every change before anything is published.
+- **Safe & reversible:** Every edit is saved cleanly and can be rolled back if a test fails.
+- **Never gets stuck:** Automatically tracks progress and recovers cleanly if an interruption happens.
+
+## How It Works
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/auto-ai-gen-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/auto-ai-gen-light.svg">
+  <img alt="How Auto AI Gen works" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/auto-ai-gen-dark.svg" width="100%">
+</picture>
+
+
+<a id="for-developers"></a>
+<details>
+<summary><b>For Developers — Technical Architecture, Setup &amp; Tests</b></summary>
 
 <br/>
 
@@ -27,12 +45,6 @@
 - **Provider resilience:** OpenAI, Anthropic, and local CLI providers with circuit breakers, health checks, and subscription limit recovery (`providers/openai_provider.py`, `providers/anthropic_provider.py`, `providers/circuit_breaker.py`, `providers/subscription_limits.py`).
 
 ## Architecture
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/auto-ai-gen-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/auto-ai-gen-light.svg">
-  <img alt="auto-ai-gen workflow diagram" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/auto-ai-gen-dark.svg" width="100%">
-</picture>
 
 ## Development
 
@@ -52,13 +64,13 @@ ruff check .
 - [Subscription limit recovery](docs/subscription-limit-recovery.md) and [local subscription runner](docs/local-subscription-runner.md)
 - [Security boundaries](docs/security-boundaries.md)
 
-<br/>
+</details>
 
 ## Connected Projects
 
-- **HiveMind (Phone App)** — Phone-first AI prompt router via Apple Shortcuts · [**Live**](https://ndabney562.github.io/hivemind-app/) · [Repository](https://github.com/ndabney562/hivemind-app)
-- **HiveKit** — Shared Swift logic & CLI tooling for Hive · [Repository](https://github.com/ndabney562/hive-kit)
-- **World Simulator** — Continuous-scale Earth simulation · [**Live**](https://ndabney562.github.io/world-simulator/) · [Repository](https://github.com/ndabney562/world-simulator)
+- **Local Trainer** — Train smarter AI models on your Mac for $0 · [About](https://github.com/ndabney562/local-trainer)
+- **Weekly Cleanup** — 1-minute weekly Mac backup and clutter check-up · [About](https://github.com/ndabney562/weekly-cleanup)
+- **Agent Builder** — Hatch a custom AI helper in 9 easy steps · [**Try it**](https://agent-builder.drapery-21-land.workers.dev) · [About](https://github.com/ndabney562/agent-builder)
 
 <br/>
 
@@ -70,6 +82,6 @@ ruff check .
   <img alt="" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-dark.svg" width="100%">
 </picture>
 
-<sub>Part of <a href="https://github.com/ndabney562">Noah Dabney (@ndabney562)</a> · Editorial Engineering Studio</sub>
+<sub><a href="https://github.com/ndabney562">Noah Dabney (@ndabney562)</a> · Brooklyn, NY</sub>
 
 </div>
