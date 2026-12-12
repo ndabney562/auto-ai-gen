@@ -12,6 +12,9 @@
 
 </div>
 
+> [!TIP]
+> **TL;DR:** A durable Python control plane that schedules multi-file AI coding tasks, applies atomic git patches, runs cross-model reviews, and publishes verified PRs automatically.
+
 <br/>
 
 ## Overview
@@ -25,15 +28,11 @@
 
 ## Architecture
 
-```mermaid
-flowchart LR
-  Queue["Task Queue (task_queue.py)"] --> Loop["Orchestrator Loop & State Machine"]
-  Loop --> Exec["Executor & Multi-File Engine"]
-  Exec -->|"Implement & Repair"| Providers["Providers (Anthropic, OpenAI, CLI)"]
-  Exec -->|"Transactional Patch"| Repo["Git Workspace (patch_transaction.py)"]
-  Repo -->|"Validate & Review"| Audit["Audit & Integration"]
-  Audit -->|"Open / Merge PR"| GitHub["GitHub Publisher (github_publish.py)"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/auto-ai-gen-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/auto-ai-gen-light.svg">
+  <img alt="auto-ai-gen workflow diagram" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/auto-ai-gen-dark.svg" width="100%">
+</picture>
 
 ## Development
 
