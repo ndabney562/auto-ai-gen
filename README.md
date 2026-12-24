@@ -12,13 +12,15 @@
 
 </div>
 
+> **Retired: early experiment, now replaced by HiveMind.** This code is kept for reference and is no longer developed. The iPhone app for its replacement is [HiveMind](https://github.com/ndabney562/hivemind-app).
+
 ## What This Is
 
-**Auto AI Gen** is an automated AI coding assistant that plans, writes, double-checks, and ships software updates safely.
+**Auto AI Gen** was an experiment in an AI coding assistant that plans, writes and double-checks software updates before anything is published.
 
 - **Checks its own work:** A second AI model reviews every change before anything is published.
 - **Safe & reversible:** Every edit is saved cleanly and can be rolled back if a test fails.
-- **Never gets stuck:** Automatically tracks progress and recovers cleanly if an interruption happens.
+- **Built to recover:** It saves its progress so it can pick up after an interruption. This passed offline tests, but it never completed an unattended run with real AI models through a usage-limit reset or a restart.
 
 ## How It Works
 
@@ -45,6 +47,15 @@
 - **Provider resilience:** OpenAI, Anthropic, and local CLI providers with circuit breakers, health checks, and subscription limit recovery (`providers/openai_provider.py`, `providers/anthropic_provider.py`, `providers/circuit_breaker.py`, `providers/subscription_limits.py`).
 
 ## Architecture
+
+Each task moves through saved phases, so a restart resumes from the last one:
+
+1. **Implement:** one AI (Claude or Codex) proposes complete file contents for the requested paths.
+2. **Validate:** the proposal becomes a Git commit, and its tests and lint run in a Docker container with no network access.
+3. **Review:** the other AI reviews that exact commit. A failed test or a rejected review sends the task back to step 1, for up to three attempts.
+4. **Publish:** an approved commit is opened as a pull request, and can merge only after CI passes.
+
+Limits: it edits only Python and Markdown files inside `orchestrator`, `providers`, `tests` and `docs`.
 
 ## Development
 
