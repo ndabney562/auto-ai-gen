@@ -1,5 +1,7 @@
 # HANDOFF
 
+**Status (2026-12-24):** Retired and archived. HiveMind replaced this project on 2026-10-30. The notes below are historical; there is no next step.
+
 **Goal:** Build auto-ai-gen into a durable control plane for autonomous multi-model engineering agents (Claude implements, OpenAI reviews), with safe queueing, integration, CI repair, and supervised unattended operation.
 
 **Done:**

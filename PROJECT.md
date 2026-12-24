@@ -1,5 +1,7 @@
 # auto-ai-gen
 
+**Status:** Retired. Replaced by HiveMind on 2026-10-30; the open milestones will not be finished here.
+
 Durable control plane for autonomous multi-model AI engineering agents that use OpenAI, Anthropic and GitHub.
 
 ## Milestones
